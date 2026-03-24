@@ -1,0 +1,49 @@
+INVOICE 1:
+Invoice #INV-2024-001
+Date: 2024-03-15
+Customer: Acme Corporation
+Amount: $5,500.00
+Due Date: 2024-04-15
+Description: Premium Service Package - Q1 2024
+Contact: john@acmecorp.com
+Payment Status: Paid
+
+INVOICE 2:
+Invoice #INV-2024-002
+Date: 2024-03-18
+Customer: Tech Startup Inc
+Amount: $2,750.00
+Due Date: 2024-04-18
+Description: Basic Service Package - Monthly
+Contact: finance@techstartup.com
+Payment Status: Pending
+
+INVOICE 3:
+Invoice #INV-2024-003
+Date: 2024-03-20
+Customer: Global Solutions Ltd
+Amount: $8,900.00
+Due Date: 2024-04-20
+Description: Enterprise Service Package - Annual Contract
+Contact: accounts@globalsolutions.com
+Payment Status: Pending
+
+INVOICE 4:
+Invoice #INV-2024-004
+Date: 2024-03-22
+Customer: NewTech Ventures
+Amount: invalid_amount
+Due Date: 2024-04-22
+Description: Professional Services
+Contact: billing@newtech.com
+Payment Status: Overdue
+
+INVOICE 5:
+Invoice #INV-2024-005
+Date: 2024-03-25
+Customer: Finance Partners
+Amount: $12,000.00
+Due Date: 2024-04-25
+Description: Consulting Services - Q1
+Contact: ap@financepartners.com
+Payment Status: Paid

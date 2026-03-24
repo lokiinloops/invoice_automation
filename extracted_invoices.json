@@ -1,0 +1,53 @@
+{
+  "total_invoices": 5,
+  "valid_invoices": 4,
+  "invoices": [
+    {
+      "invoice_number": "INV-2024-001",
+      "date": "2024-03-15",
+      "customer": "Acme Corporation",
+      "amount": 5500.0,
+      "due_date": "2024-04-15",
+      "description": "Premium Service Package - Q1 2024",
+      "contact": "john@acmecorp.com",
+      "status": "Paid"
+    },
+    {
+      "invoice_number": "INV-2024-002",
+      "date": "2024-03-18",
+      "customer": "Tech Startup Inc",
+      "amount": 2750.0,
+      "due_date": "2024-04-18",
+      "description": "Basic Service Package - Monthly",
+      "contact": "finance@techstartup.com",
+      "status": "Pending"
+    },
+    {
+      "invoice_number": "INV-2024-003",
+      "date": "2024-03-20",
+      "customer": "Global Solutions Ltd",
+      "amount": 8900.0,
+      "due_date": "2024-04-20",
+      "description": "Enterprise Service Package - Annual Contract",
+      "contact": "accounts@globalsolutions.com",
+      "status": "Pending"
+    },
+    {
+      "invoice_number": "INV-2024-005",
+      "date": "2024-03-25",
+      "customer": "Finance Partners",
+      "amount": 12000.0,
+      "due_date": "2024-04-25",
+      "description": "Consulting Services - Q1",
+      "contact": "ap@financepartners.com",
+      "status": "Paid"
+    }
+  ],
+  "summary": {
+    "total_amount": 29150.0,
+    "paid_amount": 17500.0,
+    "pending_amount": 11650.0,
+    "overdue_amount": 0.0,
+    "average_amount": 7287.5
+  }
+}

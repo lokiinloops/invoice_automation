@@ -1,0 +1,6 @@
+VALIDATION ERRORS:
+=================
+
+Invoice: INV-2024-004
+  - Invalid amount format: 'invalid_amount'
+

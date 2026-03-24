@@ -1,0 +1,36 @@
+==================================================
+             INVOICE PROCESSING REPORT            
+==================================================
+Generated on: 2026-03-24 08:54:07
+
+--- DATA QUALITY SUMMARY ---
+Total Invoices Processed : 5
+Valid Invoices           : 4
+Invoices with Errors     : 1
+
+--- SUMMARY METRICS ---
+Total Revenue            : $29,150.00
+Average Invoice Amount   : $7,287.50
+
+Revenue Breakdown by Status:
+  Paid    : 2 invoices ($17,500.00)
+  Pending : 2 invoices ($11,650.00)
+  Overdue : 0 invoices ($0.00)
+
+--- RISK ALERTS ---
+No overdue invoices.
+
+High-Value Invoices (> $5,000):
+  - INV-2024-001 (Acme Corporation): $5,500.00
+  - INV-2024-003 (Global Solutions Ltd): $8,900.00
+  - INV-2024-005 (Finance Partners): $12,000.00
+
+Validation Errors (Invalid/Missing Data):
+  - INV-2024-004: Invalid amount format: 'invalid_amount'
+
+--- EXTRACTED VALID INVOICES ---
+[INV-2024-001] 2024-03-15 | Acme Corporation     | $  5,500.00 | Paid
+[INV-2024-002] 2024-03-18 | Tech Startup Inc     | $  2,750.00 | Pending
+[INV-2024-003] 2024-03-20 | Global Solutions Ltd | $  8,900.00 | Pending
+[INV-2024-005] 2024-03-25 | Finance Partners     | $ 12,000.00 | Paid
+==================================================
